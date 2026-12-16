@@ -25,7 +25,7 @@ Projeto de análise de dados e automação desenvolvido para investigar a causa 
 
 ## 3. Link da planilha do squad
 
-- **Planilha do Squad (Google Sheets):** <https://docs.google.com/spreadsheets/d/1vbcDkcDcCU8q2UtW7f3H1R4vWGAeFIvqXc2UgV5THI0/edit?usp=sharing>
+- **Planilha do Squad (Google Sheets):** <https://docs.google.com/spreadsheets/d/1vbcDkcDcCU8q2UtW7f3H1R4vWGAeFlvqXc2UgV5THI0/edit?usp=sharing>
 - **Permissão configurada:** `Qualquer pessoa com o link: Leitor`
 - **Cópia completa em Excel no repositório:** [`analise/planilha_squad.xlsx`](analise/planilha_squad.xlsx) *(já com as correções em `Relatos`, `Vendas`, fórmulas de variação e mapas de calor em `Cruzamento` e o contrato de saída preenchido em `Resumo`).*
 
